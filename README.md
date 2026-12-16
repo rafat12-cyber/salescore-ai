@@ -2,6 +2,8 @@
 
 SalesCore AI is an initiative for intelligent sales and customer engagement across the customer lifecycle.
 
+**Official website:** https://useacore.com/salescore
+
 ## Scope
 
 Development objectives include product discovery, order assistance, post-sale support and policy-aware escalation. Autonomous resolution rates have not been established here.
