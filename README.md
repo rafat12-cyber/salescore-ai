@@ -19,3 +19,9 @@ This repository does not contain commercial source code, confidential datasets, 
 ## Related links
 
 [Founder portfolio](https://github.com/rafat12-cyber)
+
+## AMIG — proposed initiative
+
+AMIG is a proposed routing initiative for efficient sales assistance, with business rules remaining authoritative and model selection evaluated for quality and cost.
+
+Status: validation pending. No measured savings, novelty, production readiness or benchmark results are claimed.
